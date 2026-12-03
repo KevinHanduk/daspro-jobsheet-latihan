@@ -51,10 +51,10 @@ public class NilaiMhs04 {
             } while (nilaiKuis < 0 || nilaiKuis > 100 || nilaiUTS < 0 || nilaiUTS > 100 || nilaiUAS < 0 || nilaiUAS > 100);
             double nilaiAkhir = hitungNilaiAkhir(nilaiKuis, nilaiUTS, nilaiUAS, nilaiTugas);
             String status = tentukanStatus(nilaiAkhir);
-            System.out.println("Nilai Akhir: "+ nama + " adalah " + nilaiAkhir);
+            System.out.println("Nilai Akhir "+ nama + " adalah " + nilaiAkhir);
             System.out.println("Status: "+ status);
-            System.out.println("Tambah Mahasiswa (Y/N)?");
-            tambahMahasiswa = sc.next().equalsIgnoreCase("Y");
+            System.out.println("Tambah Mahasiswa (y/t)?");
+            tambahMahasiswa = sc.next().equalsIgnoreCase("y");
         } while (tambahMahasiswa);
         System.out.println("jumlah mahasiswa: " + (jumlahlulus + jumlahTidakLulus));
         System.out.println("Jumlah lulus: " + jumlahlulus);
